@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Soliman+Ramadan+%F0%9F%91%8B;Full-Stack+Developer;Next.js+%26+Laravel+Specialist;Multi-Tenant+SaaS+Builder" alt="Typing SVG" />
 
-<h1>Suleiman Ramadan (ursolom)</h1><p><strong>Full Stack Developer — React, Next.js, TypeScript, Node.js, PostgreSQL, React Native</strong></p><p><a href="https://ursolom.vercel.app/">Portfolio</a> · <a href="https://github.com/ursolom">GitHub</a> · <a href="https://www.linkedin.com/in/suleiman-mohamed">LinkedIn</a></p><p>Building fast, polished web and mobile products.</p>
+<h1>Suleiman Ramadan (ursolom)</h1><p><strong>Full Stack Developer — React, Next.js, TypeScript, Node.js, PostgreSQL, React Native</strong></p><p><a href="https://ursolom.vercel.app/">Portfolio</a> · <a href="https://github.com/ursolom">GitHub</a> · <a href="https://www.linkedin.com/in/ursolom">LinkedIn</a></p><p>Building fast, polished web and mobile products.</p>
 
 </div>
 
