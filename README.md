@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Soliman+Ramadan+%F0%9F%91%8B;Full-Stack+Developer;Next.js+%26+Laravel+Specialist;Multi-Tenant+SaaS+Builder" alt="Typing SVG" />
 
-### Full-Stack Developer | Next.js · React · TypeScript · Laravel · Filament
+<h1>Suleiman Ramadan (ursolom)</h1><p><strong>Full Stack Developer — React, Next.js, TypeScript, Node.js, PostgreSQL, React Native</strong></p><p><a href="https://ursolom.vercel.app/">Portfolio</a> · <a href="https://github.com/ursolom">GitHub</a> · <a href="https://www.linkedin.com/in/suleiman-mohamed">LinkedIn</a></p><p>Building fast, polished web and mobile products.</p>
 
 </div>
 
@@ -14,7 +14,7 @@ I'm **Soliman Ramadan**, a freelance full-stack developer from Egypt. I build pr
 - ⚛️ **Frontend:** Next.js, React, TypeScript, Tailwind CSS
 - 🐘 **Backend:** Laravel / PHP, **Filament** admin panels, REST APIs, MySQL
 - 📱 **Mobile:** React Native / Expo apps
-- 🤝 **Freelancing on [Mostaql](https://mostaql.com/u/o_oAhmed)** — open to new projects
+- 🤝 **Freelancing on [Mostaql](https://mostaql.com/u/o_oAhmed)** — building fast, polished web and mobile products
 
 ## 🚀 Featured Work
 
@@ -84,12 +84,12 @@ I'm **Soliman Ramadan**, a freelance full-stack developer from Egypt. I build pr
 
 </div>
 
-## 🤝 Let's Work Together
+## 🤝 Connect
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ursolom.vercel.app-70A5FD?style=for-the-badge&logo=vercel&logoColor=white)](https://ursolom.vercel.app)
-[![Mostaql](https://img.shields.io/badge/Mostaql-Hire%20me-2ea44f?style=for-the-badge)](https://mostaql.com/u/o_oAhmed)
+[![Mostaql](https://img.shields.io/badge/Mostaql-Profile-2ea44f?style=for-the-badge)](https://mostaql.com/u/o_oAhmed)
 [![Email](https://img.shields.io/badge/Email-ursolom.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ursolom.dev@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=ursolom&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
